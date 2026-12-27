@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
+  <remote name="gitlab"
+          fetch="https://gitlab.com/" />
+
   <!-- LineageEXT additions -->
+  <project path="packages/apps/FaceUnlock" name="halcyonproject/packages_apps_faceunlock" remote="gitlab" revision="17.0" />
   <project path="packages/apps/Freeform" name="LineageEXT/packages_apps_Freeform" remote="github" revision="seventeen" />
   <project path="vendor/gapps" name="LineageEXT/vendor_gapps" remote="github" revision="cinnamonbun" clone-depth="1" />
 
